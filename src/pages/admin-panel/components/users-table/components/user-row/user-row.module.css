@@ -1,0 +1,53 @@
+.container {
+	display: flex;
+	align-items: center;
+}
+
+.loginColumn {
+	flex: 1;
+	padding: 10px;
+	text-align: left;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	color: #333;
+	font-size: 14px;
+}
+
+.registeredAtColumn {
+	width: 150px;
+	padding: 10px;
+	text-align: center;
+	color: #666;
+	font-size: 14px;
+}
+
+.roleColumn {
+	width: 200px;
+	padding: 10px;
+	text-align: left;
+	display: flex;
+	align-items: center;
+}
+
+.actionsColumn {
+	width: 80px;
+	padding: 10px;
+	text-align: center;
+}
+
+.select {
+	padding: 6px;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	background-color: #fff;
+	font-size: 14px;
+	flex: 1;
+	margin-right: 10px;
+	transition: border-color 0.2s;
+}
+
+.select:focus {
+	border-color: #007bff;
+	outline: none;
+}

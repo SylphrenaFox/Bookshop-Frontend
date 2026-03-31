@@ -1,0 +1,631 @@
+{
+  "users": [
+    {
+      "email": "admin123@mail.ru",
+      "password": "admin123",
+      "registered_at": "2051-09-17 12:23",
+      "role_id": 1,
+      "id": 4
+    },
+    {
+      "email": "qwe123@mail.com",
+      "password": "qwe123",
+      "registered_at": "2051-09-17 12:23",
+      "role_id": 2,
+      "id": 5,
+      "orders": [
+        {
+          "id": 343947,
+          "items": [
+            {
+              "productId": 14,
+              "title": "Фауст",
+              "author": "Иоганн Вольфганг фон Гёте",
+              "price": 450,
+              "quantity": 1
+            },
+            {
+              "productId": 28,
+              "title": "Хроники Нарнии: Лев, колдунья и платяной шкаф",
+              "author": "К.С. Льюис",
+              "price": 450,
+              "quantity": 1
+            },
+            {
+              "productId": 11,
+              "title": "Мастер и Маргарита",
+              "author": "Михаил Булгаков",
+              "price": 550,
+              "quantity": 1
+            },
+            {
+              "productId": 12,
+              "title": "Война и мир",
+              "author": "Лев Толстой",
+              "price": 900,
+              "quantity": 1
+            },
+            {
+              "productId": 6,
+              "title": "Дюна",
+              "author": "Фрэнк Герберт",
+              "price": 700,
+              "quantity": 1
+            }
+          ],
+          "total": 3050,
+          "name": "Mariya",
+          "phone": "+79134791714",
+          "address": "Moscow, Kash",
+          "date": "2026-03-23T11:19:12.424Z"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "id": 1,
+      "name": "admin"
+    },
+    {
+      "id": 2,
+      "name": "client"
+    },
+    {
+      "id": 3,
+      "name": "guest"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "title": "1984",
+      "author": "Джордж Оруэлл",
+      "publisher": "Secker & Warburg",
+      "image_url": "/images/book-covers/1984.jpg",
+      "description": "Дистопия о тоталитарном обществе",
+      "price": 500,
+      "category_id": 1,
+      "stock": 33,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Властелин колец: Братство кольца",
+      "author": "Дж.Р.Р. Толкин",
+      "publisher": "Allen & Unwin",
+      "image_url": "/images/book-covers/lord-of-the-rings.jpg",
+      "description": "Эпическая фантазия",
+      "price": 800,
+      "category_id": 2,
+      "stock": 15,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Шерлок Холмс: Полное собрание",
+      "author": "Артур Конан Дойл",
+      "publisher": "George Newnes",
+      "image_url": "/images/book-covers/sherlock.jpg",
+      "description": "Классические детективы",
+      "price": 1200,
+      "category_id": 3,
+      "stock": 10,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 4,
+      "title": "Гарри Поттер и философский камень",
+      "author": "Дж.К. Роулинг",
+      "publisher": "Bloomsbury",
+      "image_url": "/images/book-covers/harry-potter1.jpg",
+      "description": "Фантастика для детей",
+      "price": 600,
+      "category_id": 2,
+      "stock": 25,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 5,
+      "title": "Преступление и наказание",
+      "author": "Фёдор Достоевский",
+      "publisher": "The Russian Messenger",
+      "image_url": "/images/book-covers/crime-and-punishment.jpg",
+      "description": "Классическая русская литература",
+      "price": 400,
+      "category_id": 4,
+      "stock": 18,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 6,
+      "title": "Дюна",
+      "author": "Фрэнк Герберт",
+      "publisher": "Chilton Books",
+      "image_url": "/images/book-covers/dune.jpg",
+      "description": "Научная фантастика о планете-пустыне",
+      "price": 700,
+      "category_id": 1,
+      "stock": 12,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 7,
+      "title": "Убийство в Восточном экспрессе",
+      "author": "Агата Кристи",
+      "publisher": "Collins Crime Club",
+      "image_url": "/images/book-covers/oriental-express.jpg",
+      "description": "Классический детектив",
+      "price": 550,
+      "category_id": 3,
+      "stock": 22,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 8,
+      "title": "Гордость и предубеждение",
+      "author": "Джейн Остин",
+      "publisher": "T. Egerton",
+      "image_url": "/images/book-covers/pride-and-predjudice.jpg",
+      "description": "Романтическая классика",
+      "price": 450,
+      "category_id": 4,
+      "stock": 30,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 9,
+      "title": "Автостопом по галактике",
+      "author": "Дуглас Адамс",
+      "publisher": "Pan Books",
+      "image_url": "/images/book-covers/galaxy.jpg",
+      "description": "Юмористическая научная фантастика",
+      "price": 650,
+      "category_id": 1,
+      "stock": 14,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 10,
+      "title": "Хоббит",
+      "author": "Дж.Р.Р. Толкин",
+      "publisher": "Allen & Unwin",
+      "image_url": "/images/book-covers/hobbit.jpg",
+      "description": "Приключенческая фантазия",
+      "price": 500,
+      "category_id": 2,
+      "stock": 16,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 11,
+      "title": "Мастер и Маргарита",
+      "author": "Михаил Булгаков",
+      "publisher": "YMCA Press",
+      "image_url": "/images/book-covers/master-and-margarita.jpg",
+      "description": "Сатирическая фантазия",
+      "price": 550,
+      "category_id": 4,
+      "stock": 20,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 12,
+      "title": "Война и мир",
+      "author": "Лев Толстой",
+      "publisher": "The Russian Messenger",
+      "image_url": "/images/book-covers/war-and-peace.jpg",
+      "description": "Эпическая историческая классика",
+      "price": 900,
+      "category_id": 4,
+      "stock": 12,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 13,
+      "title": "Ночной дозор",
+      "author": "Сергей Лукьяненко",
+      "publisher": "AST",
+      "image_url": "/images/book-covers/night-watch.jpg",
+      "description": "Городская фэнтези",
+      "price": 600,
+      "category_id": 2,
+      "stock": 18,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 14,
+      "title": "Фауст",
+      "author": "Иоганн Вольфганг фон Гёте",
+      "publisher": "Cotta",
+      "image_url": "/images/book-covers/faust.jpg",
+      "description": "Философская драма",
+      "price": 450,
+      "category_id": 4,
+      "stock": 25,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 15,
+      "title": "Игра престолов",
+      "author": "Джордж Р.Р. Мартин",
+      "publisher": "Bantam Spectra",
+      "image_url": "/images/book-covers/game-of-thrones.jpg",
+      "description": "Эпическое фэнтези",
+      "price": 750,
+      "category_id": 2,
+      "stock": 15,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 16,
+      "title": "451 градус по Фаренгейту",
+      "author": "Рэй Брэдбери",
+      "publisher": "Ballantine Books",
+      "image_url": "/images/book-covers/fahrenheit-451.jpg",
+      "description": "Дистопическая научная фантастика",
+      "price": 500,
+      "category_id": 1,
+      "stock": 22,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 17,
+      "title": "Алиса в Зазеркалье",
+      "author": "Льюис Кэрролл",
+      "publisher": "Macmillan",
+      "image_url": "/images/book-covers/alice-in-wonderland.jpg",
+      "description": "Детская фантазия",
+      "price": 400,
+      "category_id": 5,
+      "stock": 30,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 18,
+      "title": "Солярис",
+      "author": "Станислав Лем",
+      "publisher": "Wydawnictwo Ministerstwa Obrony Narodowej",
+      "image_url": "/images/book-covers/solaris.jpg",
+      "description": "Философская научная фантастика",
+      "price": 550,
+      "category_id": 1,
+      "stock": 14,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 19,
+      "title": "Десять негритят",
+      "author": "Агата Кристи",
+      "publisher": "Collins Crime Club",
+      "image_url": "/images/book-covers/and-then-there-were-none.jpg",
+      "description": "Психологический детектив",
+      "price": 500,
+      "category_id": 3,
+      "stock": 20,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 20,
+      "title": "Властелин колец: Две крепости",
+      "author": "Дж.Р.Р. Толкин",
+      "publisher": "Allen & Unwin",
+      "image_url": "/images/book-covers/two-towers.jpg",
+      "description": "Продолжение эпической фантазии",
+      "price": 800,
+      "category_id": 2,
+      "stock": 15,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 21,
+      "title": "Братья Карамазовы",
+      "author": "Фёдор Достоевский",
+      "publisher": "The Russian Messenger",
+      "image_url": "/images/book-covers/karamazov-brothers.jpg",
+      "description": "Философский роман",
+      "price": 700,
+      "category_id": 4,
+      "stock": 10,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 22,
+      "title": "Нейромант",
+      "author": "Уильям Гибсон",
+      "publisher": "Ace Books",
+      "image_url": "/images/book-covers/neuromancer.jpg",
+      "description": "Киберпанк научная фантастика",
+      "price": 600,
+      "category_id": 1,
+      "stock": 18,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 23,
+      "title": "Гарри Поттер и Тайная комната",
+      "author": "Дж.К. Роулинг",
+      "publisher": "Bloomsbury",
+      "image_url": "/images/book-covers/harry-potter2.jpg",
+      "description": "Продолжение волшебных приключений",
+      "price": 600,
+      "category_id": 2,
+      "stock": 25,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 24,
+      "title": "Космос",
+      "author": "Карл Саган",
+      "publisher": "Random House",
+      "image_url": "/images/book-covers/cosmos.jpg",
+      "description": "Популярная наука о вселенной",
+      "price": 650,
+      "category_id": 6,
+      "stock": 20,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 25,
+      "title": "Имя розы",
+      "author": "Умберто Эко",
+      "publisher": "Bompiani",
+      "image_url": "/images/book-covers/name-of-the-rose.jpg",
+      "description": "Исторический детектив",
+      "price": 550,
+      "category_id": 3,
+      "stock": 16,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 26,
+      "title": "Властелин колец: Возвращение короля",
+      "author": "Дж.Р.Р. Толкин",
+      "publisher": "Allen & Unwin",
+      "image_url": "/images/book-covers/return-of-the-king.jpg",
+      "description": "Завершение эпической саги",
+      "price": 800,
+      "category_id": 2,
+      "stock": 15,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 27,
+      "title": "Эгоистичный ген",
+      "author": "Ричард Докинз",
+      "publisher": "Oxford University Press",
+      "image_url": "/images/book-covers/selfish-gene.jpg",
+      "description": "Научпоп о эволюции",
+      "price": 500,
+      "category_id": 6,
+      "stock": 22,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 28,
+      "title": "Хроники Нарнии: Лев, колдунья и платяной шкаф",
+      "author": "К.С. Льюис",
+      "publisher": "Geoffrey Bles",
+      "image_url": "/images/book-covers/narnia.jpg",
+      "description": "Детская фэнтези",
+      "price": 450,
+      "category_id": 2,
+      "stock": 28,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "id": 30,
+      "title": "Девушка с татуировкой дракона",
+      "author": "Стиг Ларссон",
+      "publisher": "Norstedts Förlag",
+      "image_url": "/images/book-covers/girl-with-dragon-tattoo.jpg",
+      "description": "Триллер-детектив",
+      "price": 650,
+      "category_id": 3,
+      "stock": 19,
+      "published_at": "2025-08-07T14:00:00Z"
+    },
+    {
+      "image_url": "/images/book-covers/zhena-bashmachnika.jpg",
+      "published_at": "2059-12-16 08:46",
+      "author": "Адриана Трижиани",
+      "title": "Жена Башмачника",
+      "description": "Впервые Энца и Чиро встретились еще детьми при очень печальных обстоятельствах, на фоне величавых итальянских Альп. Чиро - полусирота, который живет при женском монастыре, а Энца - старшая дочь в большой и очень бедной семье. Они не сетуют не судьбу и готовы к трудам и невзгодам, главное - не расставаться с близкими и с любимыми и такими прекрасными горами, которые способны залечить любые раны. Но судьба распорядится иначе - совсем детьми оба вынуждены покинуть родину и любимых людей, отправиться через океан в непостижимую и пугающую Америку. Так начинается история их жизней, полная совершенно неожиданных поворотов, искушений, невзгод, счастливых мгновений, дружбы и великой любви. Им придется встретиться и расстаться еще несколько раз, прежде чем они поймут, что судьба недаром подстраивает им встречи, и если есть что-то в жизни, способное справиться с тоской по родной Италии, так это - любовь. Но прежде им предстоит тяжко трудиться, терпеть нищету и унижения, справляться с ужасами войн...",
+      "publisher": "Фантом Пресс",
+      "category_id": 8,
+      "stock": 44,
+      "price": 500,
+      "id": 31
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Научная фантастика"
+    },
+    {
+      "id": 2,
+      "name": "Фентези"
+    },
+    {
+      "id": 3,
+      "name": "Детективы и триллеры"
+    },
+    {
+      "id": 4,
+      "name": "Классика"
+    },
+    {
+      "id": 5,
+      "name": "Для самых маленьких"
+    },
+    {
+      "id": 6,
+      "name": "Научпоп"
+    },
+    {
+      "id": 7,
+      "name": "Любовные романы"
+    },
+    {
+      "id": 8,
+      "name": "Современная проза"
+    }
+  ],
+  "sessions": [
+    {
+      "hash": "0.89903858867475294758264681149739772081375122070313",
+      "user": {
+        "id": 4,
+        "email": "admin123@mail.ru",
+        "password": "admin123",
+        "registeredAt": "2051-09-17 12:23",
+        "roleId": 1
+      },
+      "id": 1
+    },
+    {
+      "hash": "0.45369544667458394648917874292237684130668640136719",
+      "user": {
+        "id": 4,
+        "email": "admin123@mail.ru",
+        "password": "admin123",
+        "registeredAt": "2051-09-17 12:23",
+        "roleId": 1
+      },
+      "id": 2
+    },
+    {
+      "hash": "0.72075708347686173738111392594873905181884765625000",
+      "user": {
+        "id": 4,
+        "email": "admin123@mail.ru",
+        "password": "admin123",
+        "registeredAt": "2051-09-17 12:23",
+        "roleId": 1
+      },
+      "id": 3
+    },
+    {
+      "hash": "0.63516433658402249307073361705988645553588867187500",
+      "user": {
+        "id": 4,
+        "email": "admin123@mail.ru",
+        "password": "admin123",
+        "registeredAt": "2051-09-17 12:23",
+        "roleId": 1
+      },
+      "id": 4
+    },
+    {
+      "hash": "0.49485552851610203894949790992541238665580749511719",
+      "user": {
+        "id": 5,
+        "email": "qwe123@mail.com",
+        "password": "qwe123",
+        "registeredAt": "2056-04-16 22:04",
+        "roleId": "2"
+      },
+      "id": 5
+    },
+    {
+      "hash": "0.34227648744660876811707339584245346486568450927734",
+      "user": {
+        "id": 5,
+        "email": "qwe123@mail.com",
+        "password": "qwe123",
+        "registeredAt": "2056-04-16 22:04",
+        "roleId": "2"
+      },
+      "id": 8
+    },
+    {
+      "hash": "0.26257933201035865700134763756068423390388488769531",
+      "user": {
+        "id": 5,
+        "email": "qwe123@mail.com",
+        "password": "qwe123",
+        "registeredAt": "2056-04-16 22:04",
+        "roleId": "2"
+      },
+      "id": 9
+    },
+    {
+      "hash": "0.70273012874026019591866543123614974319934844970703",
+      "user": {
+        "id": 4,
+        "email": "admin123@mail.ru",
+        "password": "admin123",
+        "registeredAt": "2051-09-17 12:23",
+        "roleId": 1
+      },
+      "id": 10
+    },
+    {
+      "hash": "0.04300239313713716260423325365991331636905670166016",
+      "user": {
+        "id": 4,
+        "email": "admin123@mail.ru",
+        "password": "admin123",
+        "registeredAt": "2051-09-17 12:23",
+        "roleId": 1
+      },
+      "id": 11
+    },
+    {
+      "hash": "0.94154912636774512613158094609389081597328186035156",
+      "user": {
+        "id": 4,
+        "email": "admin123@mail.ru",
+        "password": "admin123",
+        "registeredAt": "2051-09-17 12:23",
+        "roleId": 1
+      },
+      "id": 12
+    },
+    {
+      "hash": "0.35857547828813318702145807037595659494400024414063",
+      "user": {
+        "id": 4,
+        "email": "admin123@mail.ru",
+        "password": "admin123",
+        "registeredAt": "2051-09-17 12:23",
+        "roleId": 1
+      },
+      "id": 13
+    },
+    {
+      "hash": "0.95925679472327518571006521597155369818210601806641",
+      "user": {
+        "id": 4,
+        "email": "admin123@mail.ru",
+        "password": "admin123",
+        "registeredAt": "2051-09-17 12:23",
+        "roleId": 1
+      },
+      "id": 14
+    },
+    {
+      "hash": "0.07883072212769215436622971537872217595577239990234",
+      "user": {
+        "id": 4,
+        "email": "admin123@mail.ru",
+        "password": "admin123",
+        "registeredAt": "2051-09-17 12:23",
+        "roleId": 1
+      },
+      "id": 15
+    },
+    {
+      "hash": "0.19088902961176246186880689492681995034217834472656",
+      "user": {
+        "id": 5,
+        "email": "qwe123@mail.com",
+        "password": "qwe123",
+        "registeredAt": "2056-04-16 22:04",
+        "roleId": "2"
+      },
+      "id": 16
+    }
+  ]
+}

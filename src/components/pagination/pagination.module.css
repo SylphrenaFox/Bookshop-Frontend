@@ -1,0 +1,51 @@
+.pagination {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	margin: 20px 0;
+}
+
+.navButton {
+	min-width: 40px;
+	height: 40px;
+	padding: 0;
+	background-color: transparent;
+	border: 1px solid #ddd;
+	color: #333;
+}
+
+.navButton:hover:enabled {
+	background-color: #f0f0f0;
+	border-color: #ccc;
+}
+
+.pageButton {
+	min-width: 40px;
+	height: 40px;
+	padding: 0;
+	background-color: transparent;
+	border: 1px solid #ddd;
+	color: #333;
+	font-size: 18px;
+	font-weight: 500;
+}
+
+.pageButton:hover:enabled {
+	background-color: #f0f0f0;
+	border-color: #ccc;
+}
+
+.currentPage {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-width: 40px;
+	height: 40px;
+	background-color: #007bff;
+	color: white;
+	font-size: 18px;
+	font-weight: 500;
+	border-radius: 4px;
+	border: none;
+}

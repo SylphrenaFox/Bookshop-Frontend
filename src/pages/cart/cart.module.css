@@ -1,0 +1,116 @@
+.container {
+	padding: 20px;
+	margin: 20px auto;
+	width: 1000px;
+	background-color: #ffffff;
+	border-radius: 8px;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+	min-height: 100vh;
+}
+
+.title {
+	font-size: 20px;
+	color: #333;
+	margin: 0 0 20px;
+	text-align: center;
+}
+
+.empty {
+	font-size: 16px;
+	color: #666;
+	text-align: center;
+	margin: 15px 0;
+}
+
+.itemsList {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+}
+
+.item {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background-color: #f9f9f9;
+	border: 1px solid #eee;
+	border-radius: 8px;
+	padding: 15px;
+	margin-bottom: 15px;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+	transition: box-shadow 0.3s;
+}
+
+.item:hover {
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.itemTitle {
+	font-size: 16px;
+	color: #333;
+	flex: 1;
+	margin: 0 10px 0 0;
+}
+
+.quantityInput {
+	width: 60px;
+	padding: 8px;
+	font-size: 14px;
+	text-align: center;
+	margin: 0 10px;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	transition: border-color 0.3s;
+}
+
+.quantityInput:focus {
+	border-color: #007bff;
+	outline: none;
+}
+
+.itemPrice {
+	font-size: 16px;
+	color: #333;
+	font-weight: bold;
+	margin: 0 10px;
+}
+
+.removeButton {
+	background-color: #007bff;
+	color: white;
+	border: none;
+	padding: 8px 16px;
+	font-size: 14px;
+	cursor: pointer;
+	border-radius: 5px;
+	transition: background-color 0.3s;
+}
+
+.removeButton:hover {
+	background-color: #0056b3;
+}
+
+.total {
+	font-size: 16px;
+	color: #333;
+	margin: 15px 0 0;
+	text-align: right;
+	font-weight: bold;
+}
+
+.continueButton {
+	background-color: #007bff;
+	color: white;
+	border: none;
+	padding: 8px 16px;
+	font-size: 14px;
+	cursor: pointer;
+	border-radius: 5px;
+	width: 100%;
+	margin-top: 15px;
+	transition: background-color 0.3s;
+}
+
+.continueButton:hover {
+	background-color: #0056b3;
+}

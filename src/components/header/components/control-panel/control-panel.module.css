@@ -1,0 +1,71 @@
+.container {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 8px;
+	height: 100%;
+	font-size: 15px;
+}
+
+.rightAligned {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	justify-content: flex-end;
+	height: 100%;
+}
+
+.link,
+.catalogButtonLink {
+	color: #007bff;
+	text-decoration: none;
+	font-weight: 500;
+	transition: all 0.2s ease;
+	white-space: nowrap;
+}
+
+.link:hover,
+.catalogButtonLink:hover {
+	color: #0056b3;
+	text-decoration: underline;
+}
+
+.rightAligned button,
+.rightAligned a[href] + button {
+	background: none;
+	border: none;
+	color: #007bff;
+	font-size: 15px;
+	padding: 0;
+	cursor: pointer;
+	text-decoration: none;
+}
+
+.rightAligned button:hover,
+.rightAligned a[href] + button:hover {
+	color: #c0392b;
+	text-decoration: underline;
+}
+
+.icon-wrapper {
+	display: flex;
+	align-items: center;
+	color: #007bff;
+	font-size: 30px;
+	transition: transform 0.2s ease;
+}
+
+.icon-wrapper:hover {
+	transform: scale(1.15);
+	color: #0056b3;
+}
+
+@media (max-width: 768px) {
+	.container {
+		gap: 6px;
+		font-size: 14px;
+	}
+	.icon-wrapper {
+		font-size: 1.5rem;
+	}
+}

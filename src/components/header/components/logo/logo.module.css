@@ -1,0 +1,55 @@
+.logoLink {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	text-decoration: none;
+	color: inherit;
+	min-width: 0;
+}
+
+.logoImage {
+	width: 110px;
+	height: auto;
+	object-fit: contain;
+	flex-shrink: 0;
+}
+
+.logoTextContainer {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.largeText {
+	font-size: 1.9rem;
+	font-weight: 700;
+	line-height: 1.15;
+	letter-spacing: -0.01em;
+	color: #1a1a1a;
+	white-space: nowrap;
+}
+
+.smallText {
+	font-size: 1.05rem;
+	font-weight: 600;
+	color: #007bff;
+	letter-spacing: 0.02em;
+}
+
+@media (max-width: 768px) {
+	.logoImage {
+		width: 64px;
+	}
+
+	.largeText {
+		font-size: 1.6rem;
+	}
+
+	.smallText {
+		font-size: 0.95rem;
+	}
+
+	.logoLink {
+		gap: 12px;
+	}
+}

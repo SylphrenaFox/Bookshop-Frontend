@@ -1,0 +1,28 @@
+.container {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+.form {
+	display: flex;
+	flex-direction: column;
+	width: 260px;
+}
+
+.link {
+	text-align: center;
+	color: #007bff;
+	text-decoration: none;
+	font-weight: 500;
+	transition: all 0.2s ease;
+	white-space: nowrap;
+}
+
+.error {
+	color: #e74c3c;
+	font-size: 16px;
+	margin-bottom: 10px;
+	text-align: center;
+}

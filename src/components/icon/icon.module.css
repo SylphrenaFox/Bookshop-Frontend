@@ -1,0 +1,12 @@
+.icon {
+	color: black;
+
+	&:hover {
+		cursor: pointer;
+	}
+
+	&:disabled {
+		color: #ccc;
+		cursor: not-allowed;
+	}
+}

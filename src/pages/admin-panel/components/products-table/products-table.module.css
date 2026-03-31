@@ -1,0 +1,188 @@
+.container {
+	max-width: 1300px;
+	margin: 0 auto;
+	padding: 20px;
+	background-color: #fff;
+	border-radius: 8px;
+}
+
+.title {
+	text-align: center;
+}
+
+.button {
+	background-color: #007bff;
+	color: white;
+	font-size: 14px;
+	padding: 8px 16px;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	transition: background-color 0.2s;
+}
+
+.button:hover {
+	background-color: #0056b3;
+}
+
+.searchContainer {
+	border: none;
+	display: flex;
+	gap: 10px;
+	margin-bottom: 20px;
+}
+
+.table {
+	width: 100%;
+	overflow-x: auto;
+}
+
+.nameColumn {
+	flex: 1 1 150px;
+	min-width: 150px;
+	padding: 10px;
+	text-align: left;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	border-bottom: 1px solid #eee;
+	color: #333;
+	font-size: 14px;
+}
+
+.priceColumn {
+	flex: 0 0 100px;
+	padding: 10px;
+	text-align: right;
+	border-bottom: 1px solid #eee;
+	color: #333;
+	font-size: 14px;
+}
+
+.quantityColumn {
+	flex: 0 0 100px;
+	padding: 10px;
+	text-align: center;
+	border-bottom: 1px solid #eee;
+	color: #333;
+	font-size: 14px;
+}
+
+.actionsColumn {
+	flex: 0 0 80px;
+	padding: 10px;
+	text-align: center;
+	border-bottom: 1px solid #eee;
+}
+
+.textarea {
+	width: 100%;
+	padding: 8px;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	font-size: 14px;
+	box-sizing: border-box;
+	transition: border-color 0.2s;
+	resize: vertical;
+	min-height: 60px;
+}
+
+.textarea:focus {
+	border-color: #007bff;
+	outline: none;
+}
+
+.error {
+	color: #e74c3c;
+	font-size: 14px;
+	margin-bottom: 10px;
+	text-align: left;
+}
+
+.table > div:first-child > div {
+	font-weight: 500;
+	background-color: #f8f9fa;
+	color: #555;
+	border-bottom: 2px solid #ddd;
+}
+
+.table > div:nth-child(even) > div {
+	background-color: #f9f9f9;
+}
+
+.table > div:hover > div {
+	background-color: #f5f5f5;
+}
+
+.addForm {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 15px;
+	padding: 20px;
+	background-color: #f0f8ff;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	margin: 20px 0;
+}
+
+.addForm > * {
+	flex: 1 1 300px;
+	min-width: 200px;
+}
+
+.addForm input,
+.addForm textarea {
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.addForm .actions {
+	flex: 0 0 auto;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	justify-content: flex-end;
+	width: 100%;
+}
+.categorySelect {
+	width: 100%;
+	padding: 8px;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	font-size: 14px;
+	box-sizing: border-box;
+	transition: border-color 0.2s;
+	min-height: 100px;
+}
+
+.categorySelect:focus {
+	border-color: #007bff;
+	outline: none;
+}
+
+@media (max-width: 768px) {
+	.container {
+		max-width: 100%;
+		padding: 10px;
+	}
+
+	.searchContainer {
+		flex-direction: column;
+	}
+
+	.addForm {
+		flex-direction: column;
+		gap: 15px;
+	}
+
+	.addForm > * {
+		flex: 1 1 auto;
+		min-width: 100%;
+	}
+
+	.nameColumn,
+	.priceColumn,
+	.quantityColumn {
+		min-width: 100px;
+	}
+}
